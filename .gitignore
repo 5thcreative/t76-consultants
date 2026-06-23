@@ -24,3 +24,6 @@ node_modules/
 # Unused hero variants (only hero-A is referenced)
 assets/hero/hero-B-*.png
 assets/hero/hero-C-*.png
+
+# Source PNGs (deployed as compressed JPGs)
+assets/hero/*.png
