@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Internal-only client deliverables (don't deploy)
+T76 Consultants - Brand Foundation.md
+T76 Consultants - Visual Identity Directions.md
+T76 Consultants brand onboard sheet.png
+T76 Logo.PNG
+Social Media Posts/
+design.md
+hero-preview.html
+
+# Source assets superseded by inlined index.html
+fonts/
+styles.css
+assets/banners/
+assets/canva/
+
+# Tooling
+.claude/
+node_modules/
+.vercel
+
+# Unused hero variants (only hero-A is referenced)
+assets/hero/hero-B-*.png
+assets/hero/hero-C-*.png
